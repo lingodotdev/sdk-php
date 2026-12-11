@@ -1,5 +1,10 @@
 # Lingo.dev PHP SDK
 
+> [!WARNING]
+> This SDK is deprecated and no longer maintained. It calls the V1 API, which stops on 29 January 2027.
+> Call the V2 jobs API instead, from any language over HTTP: https://lingo.dev/docs/devtools/api/jobs-over-http
+> To move existing code, see https://lingo.dev/docs/devtools/api/migration
+
 Official PHP SDK for Lingo.dev, a powerful localization engine that supports various content types including plain text, objects, and chat sequences.
 
 ## Installation
